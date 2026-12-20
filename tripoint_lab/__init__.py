@@ -1,0 +1,36 @@
+"""Exact point counts for triangular / Markoff-Hurwitz equations."""
+
+from .core import (  # noqa: F401
+    GF,
+    augmented_matrix,
+    condition_i,
+    condition_ii,
+    condition_iii,
+    condition_iv,
+    construct_star_partner,
+    count_zeros,
+    count_zeros_bruteforce,
+    count_zeros_distribution,
+    diagonal_count,
+    exponent_matrices,
+    is_prime,
+    kernel_mod,
+    lambda_solution,
+    mh_terms,
+    normalized_error,
+    prop311_bound,
+    prop311_conditions,
+    prop39_bound,
+    prop39_identity,
+    resolve_terms,
+    singular_points,
+    star_equivalent,
+    theorem37_bound,
+    theorem37_conditions,
+    theorem57_bound,
+    triangular_degree,
+    triangular_terms,
+    value_distribution,
+)
+
+__version__ = "0.1.0"
